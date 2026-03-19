@@ -1,0 +1,5 @@
+*.c
+*.txt
+min-box
+setup.sh
+test-box
